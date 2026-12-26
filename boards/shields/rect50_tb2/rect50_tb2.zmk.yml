@@ -1,0 +1,14 @@
+
+file_format: "1"
+id: rect50_tb2
+name: rect50_tb2
+type: shield
+features:
+  - keys
+  - studio
+outputs:
+  - usb
+  - ble
+siblings:
+  - rect50_tb2_left
+  - rect50_tb2_right
