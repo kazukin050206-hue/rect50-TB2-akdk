@@ -66,21 +66,21 @@
         };
 
         // H (19) +  (33) で End
-        combo_h_33_end {
+        combo_h__end {
             timeout-ms = <50>;
             key-positions = <19 33>;
             bindings = <&kp END>;
         };
 
         // (6) + Y (7) で戻る
-        combo_6_y_back {
+        combo__y_back {
             timeout-ms = <50>;
             key-positions = <6 7>;
             bindings = <&kp AC_BACK>;
         };
 
         // (6) + U (8) でエンター
-        combo_6_u_ret {
+        combo__u_ret {
             timeout-ms = <50>;
             key-positions = <6 8>;
             bindings = <&kp RET>;
