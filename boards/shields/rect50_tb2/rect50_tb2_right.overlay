@@ -44,22 +44,12 @@
             ;
     };
 
-    /* レイヤー3のときだけ XY をスクロールへ変換するプロセッサ */
-    scroll_layer3: scroll_layer3 {
-        compatible = "zmk,input-processor-xy-to-scroll";
-        #input-processor-cells = <0>;
-        layers = <3>;
-        /* スクロール方向が逆なら有効化 */
-        /* x-invert; */
-        /* y-invert; */
-    };
-
     trackball_listener: trackball_listener {
         compatible = "zmk,input-listener";
         device = <&trackball>;
         input-processors =
             <&zip_xy_transform (INPUT_TRANSFORM_XY_SWAP | INPUT_TRANSFORM_X_INVERT)>,
-            <&scroll_layer3>;
+            <&zip_layer 3 zip_xy_to_scroll_mapper>;
     };
 
     split_inputs {
