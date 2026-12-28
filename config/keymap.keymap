@@ -24,18 +24,25 @@
     combos {
         compatible = "zmk,combos";
 
-        // J (19) + K (20) で左クリック
-        combo_j_k_lclk {
+        // H (19) + J (20) で左クリック
+        combo_h_j_lclk {
             timeout-ms = <50>;
             key-positions = <19 20>;
             bindings = <&mkp LCLK>;
         };
 
-        // K (20) + L (21) で右クリック
-        combo_k_l_rclk {
+        // J (20) + K (21) で右クリック
+        combo_j_k_rclk {
             timeout-ms = <50>;
             key-positions = <20 21>;
             bindings = <&mkp RCLK>;
+        };
+
+        // Y (7) + U (8) でホイールクリック
+        combo_y_u_mclk {
+            timeout-ms = <50>;
+            key-positions = <7 8>;
+            bindings = <&mkp MCLK>;
         };
     };
 
