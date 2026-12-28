@@ -44,6 +44,47 @@
             key-positions = <7 8>;
             bindings = <&mkp MCLK>;
         };
+
+        // H (19) + U (8) で PageUp
+        combo_h_u_pgup {
+            timeout-ms = <50>;
+            key-positions = <19 8>;
+            bindings = <&kp PG_UP>;
+        };
+
+        // H (19) + M (32) で PageDown
+        combo_h_m_pgdn {
+            timeout-ms = <50>;
+            key-positions = <19 32>;
+            bindings = <&kp PG_DN>;
+        };
+        // H (19) + I (9) で Home
+        combo_h_i_home {
+            timeout-ms = <50>;
+            key-positions = <19 9>;
+            bindings = <&kp HOME>;
+        };
+
+        // H (19) +  (33) で End
+        combo_h_33_end {
+            timeout-ms = <50>;
+            key-positions = <19 33>;
+            bindings = <&kp END>;
+        };
+
+        // (6) + Y (7) で戻る
+        combo_6_y_back {
+            timeout-ms = <50>;
+            key-positions = <6 7>;
+            bindings = <&kp AC_BACK>;
+        };
+
+        // (6) + U (8) でエンター
+        combo_6_u_ret {
+            timeout-ms = <50>;
+            key-positions = <6 8>;
+            bindings = <&kp RET>;
+        };
     };
 
     keymap {
