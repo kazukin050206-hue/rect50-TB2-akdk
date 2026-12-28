@@ -76,7 +76,7 @@
         combo__y_back {
             timeout-ms = <50>;
             key-positions = <6 7>;
-            bindings = <&kp AC_BACK>;
+            bindings = <&mkp MB4>;
         };
 
         // (6) + U (8) でエンター
