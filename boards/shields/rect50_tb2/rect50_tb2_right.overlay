@@ -52,8 +52,8 @@
         scroller {
             layers = <3>;
             input-processors = <&zip_xy_to_scroll_mapper>,
-            <&zip_xy_scaler 1 2>,
-            <&zip_xy_transform INPUT_TRANSFORM_X_INVERT>;
+            <&zip_code_remover INPUT_REL_HWHEEL>
+            <&zip_xy_scaler 1 4>;
         };
     };
 
