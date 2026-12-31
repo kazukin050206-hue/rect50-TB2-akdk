@@ -25,68 +25,68 @@
         compatible = "zmk,combos";
 
         // H (19) + J (20) で左クリック
-        combo_h_j_lclk {
+        combo_lclk {
             timeout-ms = <50>;
             key-positions = <19 20>;
             bindings = <&mkp LCLK>;
         };
 
         // J (20) + K (21) で右クリック
-        combo_j_k_rclk {
+        combo_rclk {
             timeout-ms = <50>;
             key-positions = <20 21>;
             bindings = <&mkp RCLK>;
         };
 
         // Y (7) + U (8) でホイールクリック
-        combo_y_u_mclk {
+        combo_mclk {
             timeout-ms = <50>;
             key-positions = <7 8>;
             bindings = <&mkp MCLK>;
         };
 
         // H (19) + U (8) で PageUp
-        combo_h_u_pgup {
+        combo_pgup {
             timeout-ms = <50>;
             key-positions = <19 8>;
             bindings = <&kp PG_UP>;
         };
 
         // H (19) + M (32) で PageDown
-        combo_h_m_pgdn {
+        combo_pgdn {
             timeout-ms = <50>;
             key-positions = <19 32>;
             bindings = <&kp PG_DN>;
         };
         // H (19) + I (9) で Copy
-        combo_h_i_home {
+        combo_copy {
             timeout-ms = <50>;
             key-positions = <19 9>;
             bindings = <&kp LC(C)>;
         };
 
         // H (19) +  (33) で Enter
-        combo_h__end {
+        combo_ret {
             timeout-ms = <50>;
             key-positions = <19 33>;
             bindings = <&kp RET>;
         };
 
         // (6) + Y (7) で戻る
-        combo__y_back {
+        combo_back {
             timeout-ms = <50>;
             key-positions = <6 7>;
             bindings = <&mkp MB4>;
         };
 
         // H(19) + K(21) でpaste
-        combo__u_ret {
+        combo_paste {
             timeout-ms = <50>;
             key-positions = <19 21>;
             bindings = <&kp LC(V)>;
 
         // E(3) + R(4) でLANG2
-        combo__u_ret {
+        combo_lang2 {
             timeout-ms = <50>;
             key-positions = <3 4>;
             bindings = <&kp LANG2>;
