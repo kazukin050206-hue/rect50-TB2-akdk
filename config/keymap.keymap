@@ -58,18 +58,18 @@
             key-positions = <19 32>;
             bindings = <&kp PG_DN>;
         };
-        // H (19) + I (9) で Home
+        // H (19) + I (9) で Copy
         combo_h_i_home {
             timeout-ms = <50>;
             key-positions = <19 9>;
-            bindings = <&kp HOME>;
+            bindings = <&kp LC(C)>;
         };
 
-        // H (19) +  (33) で End
+        // H (19) +  (33) で Enter
         combo_h__end {
             timeout-ms = <50>;
             key-positions = <19 33>;
-            bindings = <&kp END>;
+            bindings = <&kp RET>;
         };
 
         // (6) + Y (7) で戻る
@@ -79,11 +79,18 @@
             bindings = <&mkp MB4>;
         };
 
-        // (6) + U (8) でエンター
+        // H(19) + K(21) でpaste
         combo__u_ret {
             timeout-ms = <50>;
-            key-positions = <6 8>;
-            bindings = <&kp RET>;
+            key-positions = <19 21>;
+            bindings = <&kp LC(V)>;
+
+        // E(3) + R(4) でLANG2
+        combo__u_ret {
+            timeout-ms = <50>;
+            key-positions = <3 4>;
+            bindings = <&kp LANG2>;
+
         };
     };
 
