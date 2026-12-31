@@ -58,6 +58,7 @@
             key-positions = <19 32>;
             bindings = <&kp PG_DN>;
         };
+
         // H (19) + I (9) で Copy
         combo_copy {
             timeout-ms = <50>;
@@ -84,13 +85,13 @@
             timeout-ms = <50>;
             key-positions = <19 21>;
             bindings = <&kp LC(V)>;
+        };
 
         // E(3) + R(4) でLANG2
         combo_lang2 {
             timeout-ms = <50>;
             key-positions = <3 4>;
             bindings = <&kp LANG2>;
-
         };
     };
 
